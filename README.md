@@ -78,16 +78,13 @@ Recreated 40+ functions of the C standard library from scratch at 42 Irbid — s
 
 <br>
 
-### 📊 GitHub Stats
+### 📊 GitHub Overview
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=WadeaYH&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=WadeaYH&layout=compact&theme=tokyonight&hide_border=true" width="42%" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=WadeaYH&theme=tokyonight&hide_border=true" width="70%"/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=WadeaYH&theme=tokyonight&no-frame=true&row=1&column=6" width="90%"/>
+[![Followers](https://img.shields.io/github/followers/WadeaYH?label=Followers&style=for-the-badge&logo=github&color=58A6FF&labelColor=0d1117)](https://github.com/WadeaYH?tab=followers)
+[![Smart City Stars](https://img.shields.io/github/stars/WadeaYH/smart-city-Project?label=Smart%20City%20Stars&style=for-the-badge&color=58A6FF&labelColor=0d1117)](https://github.com/WadeaYH/smart-city-Project)
+[![Last Commit](https://img.shields.io/github/last-commit/WadeaYH/smart-city-Project?label=Last%20Commit&style=for-the-badge&color=58A6FF&labelColor=0d1117)](https://github.com/WadeaYH/smart-city-Project)
 
 </div>
 
